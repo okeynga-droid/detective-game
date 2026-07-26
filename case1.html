@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Case 01</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CASE 01</h1>
+
+<h2>THE MISSING EVIDENCE</h2>
+
+<p>
+
+A witness left behind one image.
+
+Somewhere inside it...
+
+there is a hidden code.
+
+</p>
+
+<img src="evidence/evidence1.png" width="200">
+<br><br>
+
+<input
+id="answer"
+placeholder="Enter Hidden Code">
+
+<br><br>
+
+<button onclick="checkAnswer()">
+
+SUBMIT
+
+</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+function checkAnswer(){
+
+let answer=document.getElementById("answer").value;
+
+if(answer=="myra"){
+
+window.location.href="case2.html";
+
+}else{
+
+document.getElementById("result").innerHTML="Wrong Code.";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

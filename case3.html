@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Case 03</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CASE 03</h1>
+
+<h2>LOGIN REQUIRED</h2>
+
+<p>
+
+Police Database Locked.
+
+Only authorized detectives can continue.
+
+</p>
+
+<input
+id="password"
+placeholder="teka ape 4 digit">
+
+<br><br>
+
+<button onclick="login()">
+
+LOGIN
+
+</button>
+
+<p id="status"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let pass=document.getElementById("password").value;
+
+if(pass=="2910"){
+
+window.location.href="ending.html";
+
+}else{
+
+document.getElementById("status").innerHTML="ishh beday saya laa";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

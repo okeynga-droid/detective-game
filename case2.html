@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Case 02</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CASE 02</h1>
+
+<h2>ENCRYPTED MESSAGE</h2>
+
+<p>
+
+A detective found this message.
+
+Decrypt it to continue.
+
+</p>
+
+<h2 style="color:#00ff88">
+
+I OLEV YMAR
+
+</h2>
+
+<input
+id="answer"
+placeholder="ha cepatt">
+
+<br><br>
+
+<button onclick="checkAnswer()">
+
+DECRYPT
+
+</button>
+
+<p id="result"></p>
+
+</div>
+
+
+<script>
+
+function checkAnswer(){
+
+let answer=document.getElementById("answer").value.toLowerCase();
+
+if(answer=="i love myra"){
+
+window.location.href="case3.html";
+
+}else{
+
+document.getElementById("result").innerHTML="Incorrect decryption.";
+
+}
+
+}
+
+</script>
+
+
+</body>
+
+</html>
